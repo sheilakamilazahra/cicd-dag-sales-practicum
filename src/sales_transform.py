@@ -38,7 +38,3 @@ def summarize_sales(rows):
 def total_revenue(rows):
     """Menghitung total omzet seluruh baris."""
     return sum(row["quantity"] * row["unit_price"] for row in rows)
-
-
-def lint_failure_demo():
-    unused_variable = 123
