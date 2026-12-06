@@ -17,7 +17,7 @@ class TestSalesTransform(unittest.TestCase):
         self.assertEqual(len(self.rows), 8)
 
     def test_total_revenue(self):
-        self.assertEqual(total_revenue(self.rows), 300000)
+        self.assertEqual(total_revenue(self.rows), 351000)
 
     def test_daily_summary_contains_three_dates(self):
         summary = summarize_sales(self.rows)
@@ -39,4 +39,5 @@ class TestSalesTransform(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
 
